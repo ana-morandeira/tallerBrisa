@@ -11,3 +11,9 @@ services:
         value: render
       - key: FRONTEND_ORIGIN
         value: https://ana-morandeira.github.io
+      - key: BREVO_API_KEY
+        sync: false
+      - key: MAIL_SENDER_EMAIL
+        value: hola@tresdevs.com
+      - key: MAIL_SENDER_NAME
+        value: Taller Brisa
