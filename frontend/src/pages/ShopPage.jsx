@@ -1,22 +1,12 @@
-import { useEffect, useState } from 'react';
 import Header from '../components/Header';
 import ProductArtwork from '../components/ProductArtwork';
 import { useCart } from '../context/CartContext';
-import { apiRequest } from '../services/apiClient';
+import { useProducts } from '../hooks/useProducts';
 import { formatEuros } from '../utils/format';
 
 export default function ShopPage() {
-  const [products, setProducts] = useState([]);
-  const [error, setError] = useState('');
-  const [loading, setLoading] = useState(true);
+  const { products, error } = useProducts();
   const { dispatch } = useCart();
-
-  useEffect(() => {
-    apiRequest('/products')
-      .then(setProducts)
-      .catch((exception) => setError(exception.message))
-      .finally(() => setLoading(false));
-  }, []);
 
   return (
     <>
@@ -26,8 +16,7 @@ export default function ShopPage() {
           <p className="eyebrow">Objetos de barro / Serie 2026</p>
           <h1>Piezas para vivir despacio.</h1>
         </section>
-        {loading && <p role="status">Cargando piezas…</p>}
-        {error && <p className="error" role="alert">{error}</p>}
+        {error && products.length === 0 && <p className="error" role="alert">{error}</p>}
         <section className="product-grid" aria-label="Catálogo de cerámica">
           {products.map((product) => (
             <article className={`product-card${product.slug === 'fuente-ceniza' ? ' product-card--ceniza' : ''}`} key={product.id}>
@@ -50,4 +39,4 @@ export default function ShopPage() {
       </main>
     </>
   );
-}
+}1

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "slug": "taza-duna",
+    "name": "Taza Duna",
+    "description": "Taza artesanal con esmalte arena y una silueta suave.",
+    "priceCents": 1800,
+    "color": "#d6b58a",
+    "type": "mug",
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "slug": "cuenco-bruma",
+    "name": "Cuenco Bruma",
+    "description": "Cuenco amplio en gris húmedo, pensado para la mesa diaria.",
+    "priceCents": 2400,
+    "color": "#a9aaa7",
+    "type": "bowl",
+    "stock": 10
+  },
+  {
+    "id": 3,
+    "slug": "jarron-ola",
+    "name": "Jarrón Ola",
+    "description": "Jarrón escultórico con textura ondulada inspirada en el mar.",
+    "priceCents": 5600,
+    "color": "#4d7478",
+    "type": "vase",
+    "stock": 5
+  },
+  {
+    "id": 4,
+    "slug": "plato-sal",
+    "name": "Plato Sal",
+    "description": "Plato de gres blanco con bordes irregulares y tonos cálidos.",
+    "priceCents": 2200,
+    "color": "#ece6da",
+    "type": "plate",
+    "stock": 18
+  },
+  {
+    "id": 5,
+    "slug": "vasos-arcilla-set-de-4",
+    "name": "Vasos Arcilla set de 4",
+    "description": "Cuatro vasos de arcilla mate, cada pieza conserva su carácter.",
+    "priceCents": 3800,
+    "color": "#b86643",
+    "type": "glasses",
+    "stock": 8
+  },
+  {
+    "id": 6,
+    "slug": "fuente-ceniza",
+    "name": "Plato Ceniza",
+    "description": "Cenicero de gres artesanal en tono ceniza.",
+    "priceCents": 2300,
+    "color": "#77736d",
+    "type": "platter",
+    "stock": 7
+  }
+]

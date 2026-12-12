@@ -46,7 +46,7 @@ public class OrderService {
 
     private OrderSummary buildSummary(OrderRequest request) {
         List<OrderLine> lines = request.items().stream().map(this::toLine).toList();
-        long subtotalCents = lines.stream().mapToLong(OrderLine::totalCents).sum();
+        long subtotalCents = lines.stream().mapToLong(line -> line.totalCents()).sum();
         return new OrderSummary(
                 referenceGenerator.next(),
                 request.customerName().trim(),

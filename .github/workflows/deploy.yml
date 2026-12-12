@@ -34,6 +34,11 @@ jobs:
           fi
         env:
           VITE_API_URL: ${{ vars.VITE_API_URL }}
+      - name: Update products snapshot
+        run: npm run snapshot:products
+        working-directory: frontend
+        env:
+          VITE_API_URL: ${{ vars.VITE_API_URL }}
       - name: Build frontend
         run: npm run build
         working-directory: frontend
